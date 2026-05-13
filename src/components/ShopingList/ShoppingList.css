@@ -1,0 +1,98 @@
+/* ─── CONTENEDOR DE LISTA ────────────────────────────────── */
+.shopping-list-container {
+  margin-top: 2rem;
+  animation: fadeSlideUp 0.4s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+/* ─── TÍTULO DE SECCIÓN ──────────────────────────────────── */
+.list-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+/* ── Pendientes ─────────────────────────────────────────── */
+.pending .list-title {
+  color: #a7f3d0;
+  background: rgba(110, 231, 183, 0.09);
+  border: 1px solid rgba(110, 231, 183, 0.2);
+  padding: 9px 16px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  text-shadow: 0 0 12px rgba(110, 231, 183, 0.4);
+}
+
+/* pequeña línea decorativa antes del texto */
+.pending .list-title::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: linear-gradient(to bottom, #a7f3d0, #6ee7b7);
+  box-shadow: 0 0 8px rgba(110, 231, 183, 0.7);
+  flex-shrink: 0;
+}
+
+/* ── Comprado ────────────────────────────────────────────── */
+.purchased .list-title {
+  color: #818cf8;
+  background: rgba(129, 140, 248, 0.07);
+  border: 1px solid rgba(129, 140, 248, 0.15);
+  padding: 9px 16px;
+  border-radius: 12px;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.purchased .list-title::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: linear-gradient(to bottom, #818cf8, #6366f1);
+  box-shadow: 0 0 8px rgba(129, 140, 248, 0.5);
+  flex-shrink: 0;
+}
+
+/* ─── CONTENEDOR DE ÍTEMS ────────────────────────────────── */
+.list-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ─── MENSAJE VACÍO ──────────────────────────────────────── */
+.empty-msg {
+  text-align: center;
+  font-size: 0.82rem;
+  color: #555f7a;
+  padding: 18px 10px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px dashed rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  letter-spacing: 0.01em;
+}
+
+/* ─── ANIMACIÓN ──────────────────────────────────────────── */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pending  { animation-delay: 0.05s; }
+.purchased { animation-delay: 0.15s; }

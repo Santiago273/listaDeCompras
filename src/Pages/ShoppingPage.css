@@ -1,0 +1,136 @@
+/* ─── FUENTES ──────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=DM+Mono:wght@400;500&display=swap');
+
+/* ─── LAYOUT PRINCIPAL ───────────────────────────────────── */
+.main-layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 48px 24px 72px;
+  background:
+    radial-gradient(ellipse 70% 50% at 15% 0%, rgba(110, 231, 183, 0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 45% at 85% 100%, rgba(129, 140, 248, 0.06) 0%, transparent 60%),
+    #0f1117;
+  font-family: 'DM Sans', sans-serif;
+  animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+/* ─── CARD PRINCIPAL ─────────────────────────────────────── */
+.shopping-card {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  padding: 3rem;
+  border-radius: 36px;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 32px 80px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(28px) saturate(150%);
+  -webkit-backdrop-filter: blur(28px) saturate(150%);
+  overflow: hidden;
+  animation: fadeSlideUp 0.5s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+/* línea de luz superior */
+.shopping-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(110, 231, 183, 0.55) 35%,
+    rgba(129, 140, 248, 0.45) 65%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* resplandor de fondo interior */
+.shopping-card::after {
+  content: '';
+  position: absolute;
+  top: -60px; left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 120px;
+  background: radial-gradient(ellipse, rgba(110, 231, 183, 0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ─── HEADER / TÍTULO ────────────────────────────────────── */
+header {
+  text-align: center;
+  margin-bottom: 2.4rem;
+}
+
+header h1 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin: 0 0 0.6rem;
+
+  /* gradiente verde → violeta, coherente con el sistema */
+  background: linear-gradient(
+    115deg,
+    #6ee7b7 0%,
+    #a5b4fc 55%,
+    #818cf8 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  /* glow difuso */
+  filter: drop-shadow(0 0 18px rgba(110, 231, 183, 0.22));
+}
+
+/* ─── SUBTÍTULO ──────────────────────────────────────────── */
+.subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #555f7a;
+  letter-spacing: 0.01em;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ─── ANIMACIONES ────────────────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .main-layout {
+    padding: 24px 14px 48px;
+  }
+
+  .shopping-card {
+    padding: 2rem 1.5rem 2.5rem;
+    border-radius: 28px;
+  }
+
+  header h1 {
+    font-size: 1.75rem;
+  }
+}

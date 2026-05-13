@@ -1,0 +1,18 @@
+{
+  "name": "Lista de Compras",
+  "short_name": "Compras",
+  "description": "Gestión inteligente de compras compartida",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

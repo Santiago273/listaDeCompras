@@ -1,0 +1,123 @@
+/* ─── ÍTEM BASE ──────────────────────────────────────────── */
+.shopping-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  transition: background 220ms ease, border-color 220ms ease, transform 220ms ease, box-shadow 220ms ease;
+  animation: itemIn 0.35s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+.shopping-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.13);
+  transform: translateX(3px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ─── ESTADO COMPRADO ────────────────────────────────────── */
+.shopping-item.completed {
+  background: rgba(129, 140, 248, 0.05);
+  border-color: rgba(129, 140, 248, 0.12);
+  opacity: 0.75;
+}
+
+.shopping-item.completed:hover {
+  opacity: 1;
+  transform: translateX(3px);
+  border-color: rgba(129, 140, 248, 0.22);
+}
+
+.shopping-item.completed .item-name {
+  text-decoration: line-through;
+  color: #555f7a;
+}
+
+/* ─── INFO DEL ÍTEM ──────────────────────────────────────── */
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.item-name {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 0.92rem;
+  color: #e2e8f0;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.item-date {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  color: #555f7a;
+  letter-spacing: 0.02em;
+}
+
+/* ─── ACCIONES ───────────────────────────────────────────── */
+.item-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-left: 12px;
+}
+
+/* ─── BOTÓN COMPRAR ──────────────────────────────────────── */
+.check-btn {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #6ee7b7;
+  background: rgba(110, 231, 183, 0.08);
+  border: 1px solid rgba(110, 231, 183, 0.25);
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease, color 180ms ease;
+  white-space: nowrap;
+}
+
+.check-btn:hover {
+  background: rgba(110, 231, 183, 0.18);
+  border-color: rgba(110, 231, 183, 0.5);
+  box-shadow: 0 0 16px rgba(110, 231, 183, 0.15);
+  transform: scale(1.04);
+  color: #a7f3d0;
+}
+
+.check-btn:active {
+  transform: scale(0.97);
+  background: rgba(110, 231, 183, 0.24);
+}
+
+/* ─── PRECIO ─────────────────────────────────────────────── */
+.price-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #818cf8;
+  letter-spacing: -0.01em;
+  text-shadow: 0 0 16px rgba(129, 140, 248, 0.35);
+}
+
+/* ─── ANIMACIÓN DE ENTRADA ───────────────────────────────── */
+@keyframes itemIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

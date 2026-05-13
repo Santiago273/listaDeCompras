@@ -1,0 +1,64 @@
+/* src/components/ShoppingForm/ShoppingForm.css */
+.shopping-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #4338ca;
+  margin-left: 5px;
+}
+
+/* Estilo para el Select y el Input */
+.shopping-form-container select,
+.shopping-form-container input {
+  padding: 12px 15px;
+  border: 2px solid #e0e7ff;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: 'Quicksand', sans-serif;
+  outline: none;
+  background-color: #fcfcff;
+  transition: all 0.3s;
+}
+
+.shopping-form-container select:focus,
+.shopping-form-container input:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.1);
+}
+
+/* Contenedor del input con botón al lado */
+.input-with-button {
+  display: flex;
+  gap: 8px;
+}
+
+.input-with-button input {
+  flex: 1;
+}
+
+.input-with-button button {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.input-with-button button:hover {
+  background: #4f46e5;
+}

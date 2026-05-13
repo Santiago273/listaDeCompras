@@ -1,0 +1,49 @@
+<svg width="512" height="512" viewBox="0 0 680 680" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>JS Lista de Compras</title>
+  <desc>Ícono de la app Lista de Compras con iniciales J y S</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141a24"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <linearGradient id="letterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6ee7b7"/>
+      <stop offset="100%" style="stop-color:#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:transparent"/>
+      <stop offset="35%" style="stop-color:#6ee7b7;stop-opacity:0.8"/>
+      <stop offset="65%" style="stop-color:#818cf8;stop-opacity:0.7"/>
+      <stop offset="100%" style="stop-color:transparent"/>
+    </linearGradient>
+    <linearGradient id="dotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6ee7b7;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="40" y="40" width="600" height="600" rx="128" fill="url(#bgGrad)"/>
+  <rect x="40" y="40" width="600" height="600" rx="128" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+  <rect x="40" y="40" width="600" height="1.5" rx="1" fill="url(#accentLine)"/>
+
+  <circle cx="530" cy="110" r="5" fill="url(#dotGrad)"/>
+  <circle cx="550" cy="110" r="5" fill="url(#dotGrad)" opacity="0.5"/>
+  <circle cx="570" cy="110" r="5" fill="url(#dotGrad)" opacity="0.25"/>
+  <circle cx="150" cy="570" r="5" fill="url(#dotGrad)" opacity="0.25"/>
+  <circle cx="170" cy="570" r="5" fill="url(#dotGrad)" opacity="0.5"/>
+  <circle cx="190" cy="570" r="5" fill="url(#dotGrad)"/>
+
+  <ellipse cx="340" cy="340" rx="180" ry="160" fill="#6ee7b7" opacity="0.04"/>
+
+  <rect x="220" y="195" width="52" height="210" rx="10" fill="url(#letterGrad)"/>
+  <path d="M220 375 Q220 445 285 455 Q340 462 360 420 L360 380 Q340 415 295 408 Q252 400 252 375Z" fill="url(#letterGrad)"/>
+
+  <rect x="328" y="210" width="2" height="260" rx="1" fill="rgba(255,255,255,0.06)"/>
+
+  <path d="M430 230 Q430 195 390 195 L362 195 Q330 195 330 225 Q330 265 370 275 L415 288 Q455 300 455 340 Q455 385 415 390 L368 390 Q330 390 330 355 L330 340"
+        fill="none" stroke="url(#letterGrad)" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="160" y="490" width="360" height="2" rx="1" fill="url(#accentLine)" opacity="0.6"/>
+  <text x="340" y="535" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="400" letter-spacing="4" fill="rgba(255,255,255,0.2)">COMPRAS</text>
+</svg>
